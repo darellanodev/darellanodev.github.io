@@ -9,8 +9,18 @@
     <link href="https://darellanodev.github.io/tags/youtube/atom.xml" rel="self" type="application/atom+xml"/>
     <link href="https://darellanodev.github.io"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
-    <updated>2026-10-25T00:00:00+00:00</updated>
+    <updated>2026-11-17T00:00:00+00:00</updated>
     <id>https://darellanodev.github.io/tags/youtube/atom.xml</id><entry xml:lang="en">
+        <title>Prompts.chat MCP with OpenCode.</title>
+        <published>2026-11-17T00:00:00+00:00</published>
+        <updated>2026-11-17T00:00:00+00:00</updated>
+        <author>
+            <name>Unknown</name>
+        </author>
+        <link rel="alternate" href="https://darellanodev.github.io/blog/20261117-prompts-chat-mcp-with-opencode/" type="text/html"/>
+        <id>https://darellanodev.github.io/blog/20261117-prompts-chat-mcp-with-opencode/</id>
+        <summary type="html">How to use the Prompts.chat MCP with OpenCode to find community prompts from your editor and use them to review the code of a React project.</summary>
+        </entry><entry xml:lang="en">
         <title>Archify diagrams with OpenCode.</title>
         <published>2026-10-25T00:00:00+00:00</published>
         <updated>2026-10-25T00:00:00+00:00</updated>
